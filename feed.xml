@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Anaesthesia Pearls | جرعة تخدير</title>
+    <link>https://kareem19.github.io/anaesthesia-pearls-podcast/</link>
+    <atom:link href="https://kareem19.github.io/anaesthesia-pearls-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Clinical anaesthesia pearls explained in Egyptian Arabic dialect, with medical terms, drug names and doses in English. For anaesthetists.</description>
+    <language>ar-eg</language>
+    <lastBuildDate>Sat, 26 Dec 2026 05:30:00 +0200</lastBuildDate>
+    <itunes:author>Kareem Salem</itunes:author>
+    <itunes:owner>
+      <itunes:name>Kareem Salem</itunes:name>
+    </itunes:owner>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/cover.jpg"/>
+    <image>
+      <url>https://kareem19.github.io/anaesthesia-pearls-podcast/assets/cover.jpg</url>
+      <title>Anaesthesia Pearls | جرعة تخدير</title>
+      <link>https://kareem19.github.io/anaesthesia-pearls-podcast/</link>
+    </image>
+    <itunes:category text="Health &amp; Fitness">
+      <itunes:category text="Medicine"/>
+    </itunes:category>
+    <item>
+      <title>Anaesthesia Pearls: MRI, CT and Remote Locations</title>
+      <description>Muse وAlex بيشرحوا خمس معلومات عن MRI وCT وremote locations باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا خمس معلومات عن MRI وCT وremote locations باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</p><ul><li>MRI hazards: projectiles, burns and zones</li><li>Monitoring in the MRI suite</li><li>Sudden loss of end-tidal CO2 in the scanner</li><li>Gadolinium and nephrogenic systemic fibrosis</li><li>Radiation protection basics</li></ul>]]></content:encoded>
+      <pubDate>Sat, 26 Dec 2026 05:30:00 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-ep30-mri-remote/ep30-mri-remote.mp3" length="9488612" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep30-mri-remote</guid>
+      <itunes:episode>30</itunes:episode>
+      <itunes:duration>00:09:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep30.jpg"/>
+    </item>
+    <item>
+      <title>Anaesthesia Pearls: Chronic Pain and Opioids</title>
+      <description>Muse وAlex بيشرحوا خمس معلومات عن chronic pain وopioids باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا خمس معلومات عن chronic pain وopioids باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</p><ul><li>Perioperative buprenorphine for opioid use disorder</li><li>Continuing methadone postoperatively</li><li>Analgesia in opioid-tolerant spine patients</li><li>Gabapentinoid sedation and falls</li><li>Large-dose remifentanil causes acute tolerance</li></ul>]]></content:encoded>
+      <pubDate>Sat, 26 Dec 2026 05:00:00 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-ep29-chronic-pain/ep29-chronic-pain.mp3" length="9568100" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep29-chronic-pain</guid>
+      <itunes:episode>29</itunes:episode>
+      <itunes:duration>00:09:56</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep29.jpg"/>
+    </item>
+    <item>
+      <title>Anaesthesia Pearls: Day-Case and Ambulatory Anaesthesia</title>
+      <description>Muse وAlex بيشرحوا خمس معلومات عن day-case وambulatory anaesthesia باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا خمس معلومات عن day-case وambulatory anaesthesia باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</p><ul><li>Who suits ambulatory surgery</li><li>BMI cutoffs for ambulatory surgery</li><li>Discharge criteria after ambulatory surgery</li><li>Discharge after spinal or epidural anaesthesia</li><li>OSA discharge safeguards</li></ul>]]></content:encoded>
+      <pubDate>Sat, 26 Dec 2026 04:30:00 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-ep28-day-case/ep28-day-case.mp3" length="9457508" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep28-day-case</guid>
+      <itunes:episode>28</itunes:episode>
+      <itunes:duration>00:09:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep28.jpg"/>
+    </item>
+    <item>
+      <title>Anaesthesia Pearls: Positioning Injuries and Eye Protection</title>
+      <description>Muse وAlex بيشرحوا خمس معلومات عن positioning injuries وeye protection باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا خمس معلومات عن positioning injuries وeye protection باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</p><ul><li>Ulnar nerve positioning</li><li>Lithotomy nerve injuries</li><li>Prolonged lithotomy compartment syndrome</li><li>Preventing and treating corneal abrasion</li><li>Preventing postoperative visual loss</li></ul>]]></content:encoded>
+      <pubDate>Sat, 26 Dec 2026 04:00:00 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-ep27-positioning/ep27-positioning.mp3" length="9194468" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep27-positioning</guid>
+      <itunes:episode>27</itunes:episode>
+      <itunes:duration>00:09:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep27.jpg"/>
+    </item>
+    <item>
+      <title>Anaesthesia Pearls: Temperature and Hypothermia</title>
+      <description>Muse وAlex بيشرحوا خمس معلومات عن temperature وhypothermia باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا خمس معلومات عن temperature وhypothermia باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</p><ul><li>First-hour temperature fall</li><li>Temperature probe site matters</li><li>Hypothermia coagulopathy with normal labs</li><li>Preventing phase-two heat loss</li><li>Treat intense postoperative shivering</li></ul>]]></content:encoded>
+      <pubDate>Sat, 26 Dec 2026 03:30:00 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-ep26-hypothermia/ep26-hypothermia.mp3" length="10051172" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep26-hypothermia</guid>
+      <itunes:episode>26</itunes:episode>
+      <itunes:duration>00:10:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep26.jpg"/>
+    </item>
+    <item>
+      <title>Anaesthesia Pearls: Anaphylaxis and Drug Reactions Deep Dive</title>
+      <description>Muse وAlex بيشرحوا خمس معلومات عن anaphylaxis وdrug reactions باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا خمس معلومات عن anaphylaxis وdrug reactions باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</p><ul><li>Common perioperative anaphylaxis triggers</li><li>Anaphylaxis presentation</li><li>Tryptase in anaphylaxis</li><li>Latex anaphylaxis timing and avoidance</li><li>Protamine reactions</li></ul>]]></content:encoded>
+      <pubDate>Sat, 26 Dec 2026 03:00:00 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-ep25-anaphylaxis/ep25-anaphylaxis.mp3" length="10158308" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep25-anaphylaxis</guid>
+      <itunes:episode>25</itunes:episode>
+      <itunes:duration>00:10:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep25.jpg"/>
+    </item>
+    <item>
+      <title>Anaesthesia Pearls: Cardiac Arrest and Peri-Arrest Rhythms</title>
+      <description>Muse وAlex بيشرحوا خمس معلومات عن cardiac arrest وperi-arrest rhythms باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا خمس معلومات عن cardiac arrest وperi-arrest rhythms باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</p><ul><li>Early defibrillation in VF</li><li>Refractory VF antiarrhythmics</li><li>Epinephrine dose in cardiac arrest</li><li>Symptomatic bradycardia escalation</li><li>Long QT and torsades de pointes</li></ul>]]></content:encoded>
+      <pubDate>Sat, 26 Dec 2026 02:30:00 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-ep24-cardiac-arrest/ep24-cardiac-arrest.mp3" length="9438308" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep24-cardiac-arrest</guid>
+      <itunes:episode>24</itunes:episode>
+      <itunes:duration>00:09:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep24.jpg"/>
+    </item>
+    <item>
+      <title>Anaesthesia Pearls: Airway Pharmacology and Neuromuscular Reversal</title>
+      <description>Muse وAlex بيشرحوا خمس معلومات عن airway pharmacology وneuromuscular reversal باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا خمس معلومات عن airway pharmacology وneuromuscular reversal باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</p><ul><li>Rocuronium versus succinylcholine for RSI</li><li>Objective TOF threshold for safe recovery</li><li>Ceiling effect of anticholinesterases</li><li>Sugammadex for profound steroidal block</li><li>Sugammadex contraception and renal cautions</li></ul>]]></content:encoded>
+      <pubDate>Sat, 26 Dec 2026 02:00:00 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-ep23-neuromuscular-reversal/ep23-neuromuscular-reversal.mp3" length="9438308" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep23-neuromuscular-reversal</guid>
+      <itunes:episode>23</itunes:episode>
+      <itunes:duration>00:09:48</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep23.jpg"/>
+    </item>
+    <item>
+      <title>Anaesthesia Pearls: Electrolytes and Acid-Base Numbers That Matter</title>
+      <description>Muse وAlex بيشرحوا خمس معلومات عن electrolytes وacid-base باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا خمس معلومات عن electrolytes وacid-base باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</p><ul><li>Hyponatraemia correction rates by symptoms</li><li>Hyperkalaemia ECG progression</li><li>Symptomatic hypocalcaemia emergency dose</li><li>Anion gap albumin correction</li><li>Metabolic acidosis bicarbonate threshold and target</li></ul>]]></content:encoded>
+      <pubDate>Sat, 26 Dec 2026 01:30:00 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-ep22-electrolytes/ep22-electrolytes.mp3" length="8696420" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep22-electrolytes</guid>
+      <itunes:episode>22</itunes:episode>
+      <itunes:duration>00:09:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep22.jpg"/>
+    </item>
+    <item>
+      <title>Anaesthesia Pearls: Burns Anaesthesia From Resuscitation to Theatre</title>
+      <description>Muse وAlex بيشرحوا خمس معلومات عن burns anaesthesia باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا خمس معلومات عن burns anaesthesia باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</p><ul><li>Suspecting inhalation injury</li><li>Carbon monoxide poisoning</li><li>Parkland formula as a starting point</li><li>Succinylcholine hyperkalaemia after burns</li><li>Burn normothermia is about 38.5 degrees</li></ul>]]></content:encoded>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-ep21-burns/ep21-burns.mp3" length="8462948" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep21-burns</guid>
+      <itunes:episode>21</itunes:episode>
+      <itunes:duration>00:08:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep21.jpg"/>
+    </item>
+    <item>
+      <title>Anaesthesia Pearls: ENT and the Shared Airway</title>
+      <description>Muse وAlex بيشرحوا خمس معلومات عن ENT وshared airway باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا خمس معلومات عن ENT وshared airway باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</p><ul><li>Secure the shared airway before induction when in doubt</li><li>Jet ventilation settings and monitoring</li><li>Laser airway fire prevention</li><li>Induction for post-tonsillectomy haemorrhage</li><li>Neck haematoma after thyroidectomy</li></ul>]]></content:encoded>
+      <pubDate>Sat, 26 Dec 2026 00:30:00 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-ep20-ent-shared-airway/ep20-ent-shared-airway.mp3" length="8528228" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep20-ent-shared-airway</guid>
+      <itunes:episode>20</itunes:episode>
+      <itunes:duration>00:08:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep20.jpg"/>
+    </item>
+    <item>
+      <title>Anaesthesia Pearls: Ophthalmic Anaesthesia and the Open Globe</title>
+      <description>Muse وAlex بيشرحوا خمس معلومات عن ophthalmic anaesthesia وopen globe باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا خمس معلومات عن ophthalmic anaesthesia وopen globe باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</p><ul><li>Normal IOP and venous pressure</li><li>Blunting the IOP response to intubation</li><li>Succinylcholine and the open globe</li><li>Managing the oculocardiac reflex</li><li>Nitrous oxide and intraocular gas bubbles</li></ul>]]></content:encoded>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-ep19-ophthalmic/ep19-ophthalmic.mp3" length="8556260" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep19-ophthalmic</guid>
+      <itunes:episode>19</itunes:episode>
+      <itunes:duration>00:08:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep19.jpg"/>
+    </item>
+    <item>
+      <title>Anaesthesia Pearls: Elderly, Frailty and Delirium</title>
+      <description>Muse وAlex بيشرحوا خمس معلومات عن elderly وfrailty وdelirium باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا خمس معلومات عن elderly وfrailty وdelirium باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</p><ul><li>Ageing physiology</li><li>Geriatric drug dosing</li><li>Propofol requirement halves in older adults</li><li>Delirium drug avoidance</li><li>Regional versus general for hip fracture</li></ul>]]></content:encoded>
+      <pubDate>Fri, 25 Dec 2026 23:30:00 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-ep18-elderly-delirium/ep18-elderly-delirium.mp3" length="8902628" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep18-elderly-delirium</guid>
+      <itunes:episode>18</itunes:episode>
+      <itunes:duration>00:09:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep18.jpg"/>
+    </item>
+    <item>
+      <title>Anaesthesia Pearls: Obesity and OSA — Dose, Airway, Discharge</title>
+      <description>Muse وAlex بيشرحوا خمس معلومات عن obesity وOSA باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا خمس معلومات عن obesity وOSA باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</p><ul><li>STOP-Bang thresholds</li><li>Weight scalars for drug dosing in morbid obesity</li><li>Preoxygenation, CPAP and high-flow nasal oxygen in obesity</li><li>Extubation and positioning in obesity and OSA</li><li>OSA discharge safeguards</li></ul>]]></content:encoded>
+      <pubDate>Fri, 25 Dec 2026 23:00:00 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-ep17-obesity-osa/ep17-obesity-osa.mp3" length="8901092" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep17-obesity-osa</guid>
+      <itunes:episode>17</itunes:episode>
+      <itunes:duration>00:09:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep17.jpg"/>
+    </item>
+    <item>
+      <title>Anaesthesia Pearls: Thyroid, Adrenal and Phaeochromocytoma</title>
+      <description>Muse وAlex بيشرحوا خمس معلومات عن thyroid وadrenal وphaeochromocytoma باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا خمس معلومات عن thyroid وadrenal وphaeochromocytoma باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</p><ul><li>Postpone elective surgery in hyperthyroidism</li><li>Thyroid storm treatment bundle</li><li>Anaesthesia in clinical hypothyroidism</li><li>Who needs perioperative steroid cover</li><li>Phaeochromocytoma: alpha blockade before beta blockade</li></ul>]]></content:encoded>
+      <pubDate>Fri, 25 Dec 2026 22:30:00 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-ep16-thyroid-adrenal/ep16-thyroid-adrenal.mp3" length="9457508" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep16-thyroid-adrenal</guid>
+      <itunes:episode>16</itunes:episode>
+      <itunes:duration>00:09:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep16.jpg"/>
+    </item>
+    <item>
+      <title>Anaesthesia Pearls: Liver and Renal Failure Without the Traps</title>
+      <description>Muse وAlex بيشرحوا خمس معلومات عن liver وrenal failure باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا خمس معلومات عن liver وrenal failure باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</p><ul><li>Rebalanced haemostasis in liver disease</li><li>Induction in liver failure</li><li>Nondepolarising blockers in renal failure</li><li>Opioids in renal failure</li><li>Dialysis timing before surgery</li></ul>]]></content:encoded>
+      <pubDate>Fri, 25 Dec 2026 22:00:00 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-ep15-liver-renal/ep15-liver-renal.mp3" length="9682532" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep15-liver-renal</guid>
+      <itunes:episode>15</itunes:episode>
+      <itunes:duration>00:10:03</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep15.jpg"/>
+    </item>
+    <item>
+      <title>Anaesthesia Pearls: Thoracic Anaesthesia and One-Lung Ventilation</title>
+      <description>Muse وAlex بيشرحوا خمس معلومات عن thoracic anaesthesia وone-lung ventilation باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا خمس معلومات عن thoracic anaesthesia وone-lung ventilation باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</p><ul><li>One-lung ventilation shunt</li><li>Confirming double-lumen tube position</li><li>Lung-protective one-lung ventilation</li><li>Hypoxaemia on one-lung ventilation: first steps</li><li>Hypoxaemia on one-lung ventilation: escalation</li></ul>]]></content:encoded>
+      <pubDate>Fri, 25 Dec 2026 21:30:00 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-ep14-thoracic-one-lung/ep14-thoracic-one-lung.mp3" length="8503652" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep14-thoracic-one-lung</guid>
+      <itunes:episode>14</itunes:episode>
+      <itunes:duration>00:08:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep14.jpg"/>
+    </item>
+    <item>
+      <title>Anaesthesia Pearls: Trauma Anaesthesia</title>
+      <description>Muse وAlex بيشرحوا خمس معلومات عن trauma anaesthesia باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا خمس معلومات عن trauma anaesthesia باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</p><ul><li>Presume cervical spine injury</li><li>Collapse after ventilation: tension pneumothorax</li><li>Permissive hypotension target</li><li>Induction doses collapse shocked patients</li><li>Damage-control surgery pauses</li></ul>]]></content:encoded>
+      <pubDate>Fri, 25 Dec 2026 21:00:00 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-ep13-trauma/ep13-trauma.mp3" length="8442980" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep13-trauma</guid>
+      <itunes:episode>13</itunes:episode>
+      <itunes:duration>00:08:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep13.jpg"/>
+    </item>
+    <item>
+      <title>Anaesthesia Pearls: Massive Transfusion and Coagulopathy</title>
+      <description>Muse وAlex بيشرحوا خمس معلومات عن massive transfusion وcoagulopathy باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا خمس معلومات عن massive transfusion وcoagulopathy باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</p><ul><li>Coagulopathy precedes dilution</li><li>Damage-control resuscitation 1:1:1</li><li>TEG and ROTEM guide components</li><li>Replace calcium during rapid transfusion</li><li>Massive transfusion complications</li></ul>]]></content:encoded>
+      <pubDate>Fri, 25 Dec 2026 20:30:00 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-ep12-massive-transfusion/ep12-massive-transfusion.mp3" length="8018660" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep12-massive-transfusion</guid>
+      <itunes:episode>12</itunes:episode>
+      <itunes:duration>00:08:19</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep12.jpg"/>
+    </item>
+    <item>
+      <title>Anaesthesia Pearls: Sepsis and Septic Shock</title>
+      <description>Muse وAlex بيشرحوا خمس معلومات عن sepsis وseptic shock باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا خمس معلومات عن sepsis وseptic shock باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</p><ul><li>Septic shock source control and antibiotics</li><li>Post-TURP sepsis</li><li>Guiding fluid replacement</li><li>Etomidate: adrenal suppression, myoclonus and nausea</li><li>AKI diagnostic thresholds</li></ul>]]></content:encoded>
+      <pubDate>Fri, 25 Dec 2026 20:00:00 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-ep11-sepsis/ep11-sepsis.mp3" length="8732132" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep11-sepsis</guid>
+      <itunes:episode>11</itunes:episode>
+      <itunes:duration>00:09:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep11.jpg"/>
+    </item>
+    <item>
+      <title>Anaesthesia Pearls: Pain, PONV and ERAS — Recovery by Design</title>
+      <description>Muse وAlex بيشرحوا خمس معلومات باللهجة المصرية عن Apfel score والوقاية من postoperative nausea and vomiting وmultimodal analgesia ومكونات ERAS قبل وبعد العملية، والمصطلحات الطبية بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا خمس معلومات باللهجة المصرية عن Apfel score والوقاية من postoperative nausea and vomiting وmultimodal analgesia ومكونات ERAS قبل وبعد العملية، والمصطلحات الطبية بالإنجليزي</p><ul><li>Apfel score predicts postoperative nausea and vomiting</li><li>Drug prophylaxis against PONV</li><li>Multimodal perioperative analgesic strategy</li><li>Preoperative ERAS components</li><li>Postoperative ERAS components</li></ul>]]></content:encoded>
+      <pubDate>Fri, 25 Dec 2026 19:00:00 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-ep10-pain-ponv-and-eras/ep10-pain-ponv-and-eras.mp3" length="10442852" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep10-pain-ponv-and-eras</guid>
+      <itunes:episode>10</itunes:episode>
+      <itunes:duration>00:10:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep10.jpg"/>
+    </item>
+    <item>
+      <title>Anaesthesia Pearls: Perioperative Medicine — Anticoagulants, Diabetes and Fasting</title>
+      <description>Muse وAlex بيشرحوا خمس قرارات في perioperative medicine باللهجة المصرية: توقيت apixaban وrivaroxaban وdabigatran، وdual antiplatelet therapy بعد stent، وأدوية diabetes، وfasting قبل العملية، والمصطلحات الطبية بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا خمس قرارات في perioperative medicine باللهجة المصرية: توقيت apixaban وrivaroxaban وdabigatran، وdual antiplatelet therapy بعد stent، وأدوية diabetes، وfasting قبل العملية، والمصطلحات الطبية بالإنجليزي</p><ul><li>Rivaroxaban and apixaban timing</li><li>Dabigatran timing by renal function</li><li>Managing dual antiplatelet therapy</li><li>Perioperative diabetes medicines</li><li>Fasting before ambulatory surgery</li></ul>]]></content:encoded>
+      <pubDate>Fri, 25 Dec 2026 18:00:00 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-ep09-perioperative-medicine/ep09-perioperative-medicine.mp3" length="10826852" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep09-perioperative-medicine</guid>
+      <itunes:episode>9</itunes:episode>
+      <itunes:duration>00:11:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep09.jpg"/>
+    </item>
+    <item>
+      <title>Anaesthesia Pearls: Vasopressor and Inotrope Doses That Kill</title>
+      <description>Muse وAlex بيشرحوا خمس جرعات خطيرة في vasopressors وinotropes باللهجة المصرية، والمصطلحات الطبية والجرعات بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا خمس جرعات خطيرة في vasopressors وinotropes باللهجة المصرية، والمصطلحات الطبية والجرعات بالإنجليزي</p><ul><li>Noradrenaline infusion and extravasation</li><li>Septic shock pressure and vasopressor sequence</li><li>Dopamine dose bands and renal-dose myth</li><li>Phenylephrine eye drops are a systemic dose</li><li>Milrinone lusitropy</li></ul>]]></content:encoded>
+      <pubDate>Fri, 25 Dec 2026 17:00:00 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-ep08-pharmacology/ep08-pharmacology.mp3" length="11612900" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep08-pharmacology</guid>
+      <itunes:episode>8</itunes:episode>
+      <itunes:duration>00:12:04</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep08.jpg"/>
+    </item>
+    <item>
+      <title>Anaesthesia Pearls: ICU Ventilation and ARDS</title>
+      <description>Muse وAlex بيشرحوا خمس قرارات في ICU ventilation وARDS باللهجة المصرية، والمصطلحات الطبية والجرعات بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا خمس قرارات في ICU ventilation وARDS باللهجة المصرية، والمصطلحات الطبية والجرعات بالإنجليزي</p><ul><li>Low tidal volume ventilation</li><li>Setting PEEP in ARDS</li><li>Setting FiO2 in ARDS</li><li>Recruitment and proning</li><li>Adjunctive ARDS therapy</li></ul>]]></content:encoded>
+      <pubDate>Fri, 25 Dec 2026 16:00:00 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-ep07-icu-and-ards/ep07-icu-and-ards.mp3" length="11920868" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep07-icu-and-ards</guid>
+      <itunes:episode>7</itunes:episode>
+      <itunes:duration>00:12:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep07.jpg"/>
+    </item>
+    <item>
+      <title>Anaesthesia Pearls: ASRA Timing for Neuraxial Blocks and Anticoagulants</title>
+      <description>Muse وAlex بيشرحوا قواعد A S R A لتوقيت neuraxial block مع anticoagulants باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا قواعد A S R A لتوقيت neuraxial block مع anticoagulants باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</p><ul><li>LMWH timing around neuraxial block</li><li>Rivaroxaban and apixaban timing</li><li>Dabigatran timing by renal function</li><li>Antiplatelet drug waiting periods</li><li>Epidural haematoma recognition</li></ul>]]></content:encoded>
+      <pubDate>Fri, 25 Dec 2026 15:00:00 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-ep06-regional-anaesthesia/ep06-regional-anaesthesia.mp3" length="9704420" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep06-regional-anaesthesia</guid>
+      <itunes:episode>6</itunes:episode>
+      <itunes:duration>00:10:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep06.jpg"/>
+    </item>
+    <item>
+      <title>Anaesthesia Pearls: Paediatric Decisions That Keep Children Safe</title>
+      <description>Muse وAlex بيشرحوا خمس معلومات paediatric anaesthesia باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا خمس معلومات paediatric anaesthesia باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</p><ul><li>Low FRC, high oxygen consumption</li><li>Recent URI and elective surgery</li><li>Postconceptual age and postoperative apnoea</li><li>Maintenance fluids 4-2-1 rule</li><li>Pyloric stenosis is never an emergency</li></ul>]]></content:encoded>
+      <pubDate>Fri, 25 Dec 2026 14:00:00 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-ep05-paediatric-anaesthesia/ep05-paediatric-anaesthesia.mp3" length="10041572" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep05-paediatric-anaesthesia</guid>
+      <itunes:episode>5</itunes:episode>
+      <itunes:duration>00:10:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep05.jpg"/>
+    </item>
+    <item>
+      <title>Anaesthesia Pearls: Preventing the Second Brain Injury</title>
+      <description>Muse وAlex بيشرحوا خمس معلومات عن neuroanaesthesia و traumatic brain injury باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا خمس معلومات عن neuroanaesthesia و traumatic brain injury باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</p><ul><li>Secondary brain injury</li><li>Blood pressure in TBI</li><li>Hyperventilation limits</li><li>Hypertonic saline use</li><li>Fluids and steroids in TBI</li></ul>]]></content:encoded>
+      <pubDate>Fri, 25 Dec 2026 13:00:00 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-ep04-neuroanaesthesia/ep04-neuroanaesthesia.mp3" length="10591460" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep04-neuroanaesthesia</guid>
+      <itunes:episode>4</itunes:episode>
+      <itunes:duration>00:11:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep04.jpg"/>
+    </item>
+    <item>
+      <title>Anaesthesia Pearls: Protecting the Heart Around Surgery</title>
+      <description>Muse وAlex بيشرحوا خمس معلومات عن cardiac anaesthesia و perioperative myocardial infarction باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا خمس معلومات عن cardiac anaesthesia و perioperative myocardial infarction باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</p><ul><li>Drugs that do or do not protect</li><li>Managing dual antiplatelet therapy</li><li>Postoperative cardiac risk peak</li><li>Diagnosing perioperative infarction</li><li>Managing suspected infarction</li></ul>]]></content:encoded>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-ep03-cardiac-anaesthesia/ep03-cardiac-anaesthesia.mp3" length="10435172" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep03-cardiac-anaesthesia</guid>
+      <itunes:episode>3</itunes:episode>
+      <itunes:duration>00:10:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep03.jpg"/>
+    </item>
+    <item>
+      <title>Anaesthesia Pearls: Obstetric Anaesthesia Emergencies</title>
+      <description>Muse وAlex بيشرحوا خمس طوارئ في obstetric anaesthesia باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا خمس طوارئ في obstetric anaesthesia باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</p><ul><li>Managing an eclamptic seizure</li><li>Second-line uterotonics for atony</li><li>Abruption, fibrinogen and DIC</li><li>Amniotic fluid embolism</li><li>Cardiac arrest in pregnancy</li></ul>]]></content:encoded>
+      <pubDate>Fri, 25 Dec 2026 11:00:00 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-ep02-obstetric-emergencies/ep02-obstetric-emergencies.mp3" length="9817700" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep02-obstetric-emergencies</guid>
+      <itunes:episode>2</itunes:episode>
+      <itunes:duration>00:10:12</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep02.jpg"/>
+    </item>
+    <item>
+      <title>Anaesthesia Pearls: Difficult Airway and DAS 2025</title>
+      <description>Muse وAlex بيشرحوا خمس معلومات عن difficult airway وتحديث DAS 2025 باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا خمس معلومات عن difficult airway وتحديث DAS 2025 باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</p><ul><li>Preoxygenation reserve and apnoeic oxygenation</li><li>Never repeat an identical failed intubation attempt</li><li>Laryngeal mask limits and rescue role</li><li>Cannot ventilate after failed intubation</li><li>Front-of-neck access in can't intubate, can't oxygenate</li></ul>]]></content:encoded>
+      <pubDate>Fri, 25 Dec 2026 10:00:00 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-ep01-difficult-airway/ep01-difficult-airway.mp3" length="9287012" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep01-difficult-airway</guid>
+      <itunes:episode>1</itunes:episode>
+      <itunes:duration>00:09:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep01.jpg"/>
+    </item>
+  </channel>
+</rss>
