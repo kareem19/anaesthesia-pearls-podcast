@@ -630,6 +630,26 @@
       "ia_item_id": "anaesthesia-pearls-podcast",
       "ia_filename": "ep30-mri-remote.mp3",
       "ia_status": "TO BE CREATED on archive.org — upload local_mp3 renamed to ia_filename into item ia_item_id"
+    },
+    {
+      "number": 31,
+      "slug_short": "ep31-five-traps-on-the-monitor",
+      "title": "EP31: Five Traps on the Monitor",
+      "description": "Muse وAlex بيشرحوا خمس فخاخ على المونيتور: Pulse oximetry وBIS وTrain-of-four وPulse pressure variation وCVP، باللهجة المصرية والمصطلحات الطبية بالإنجليزي",
+      "topics": [
+        "Dyshaemoglobins fool two-wavelength oximetry",
+        "Limitations of BIS monitoring",
+        "Qualitative fade assessment is inaccurate",
+        "Pulse pressure variation and fluid responsiveness",
+        "CVP is a trend, not a volume meter"
+      ],
+      "duration_secs": 523,
+      "file_size_bytes": 8389988,
+      "local_mp3": "/home/hatch/workspace/podcasts/ep31-five-traps-on-the-monitor-2027-01-01/ep31-five-traps-on-the-monitor-2027-01-01.mp3",
+      "pub_date": "2027-01-01T19:29:19+02:00",
+      "thumbnail": "assets/ep31.jpg",
+      "ia_item_id": "anaesthesia-pearls-podcast",
+      "ia_filename": "ep31-five-traps-on-the-monitor.mp3"
     }
   ]
 }

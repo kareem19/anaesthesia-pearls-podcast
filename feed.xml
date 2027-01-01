@@ -9,7 +9,7 @@
     <atom:link href="https://kareem19.github.io/anaesthesia-pearls-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Clinical anaesthesia pearls explained in Egyptian Arabic dialect, with medical terms, drug names and doses in English. For anaesthetists.</description>
     <language>ar-eg</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:30:00 +0200</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 19:29:19 +0200</lastBuildDate>
     <itunes:author>Kareem Salem</itunes:author>
     <itunes:owner>
       <itunes:name>Kareem Salem</itunes:name>
@@ -25,6 +25,18 @@
     <itunes:category text="Health &amp; Fitness">
       <itunes:category text="Medicine"/>
     </itunes:category>
+    <item>
+      <title>EP31: Five Traps on the Monitor</title>
+      <description>Muse وAlex بيشرحوا خمس فخاخ على المونيتور: Pulse oximetry وBIS وTrain-of-four وPulse pressure variation وCVP، باللهجة المصرية والمصطلحات الطبية بالإنجليزي</description>
+      <content:encoded><![CDATA[<p>Muse وAlex بيشرحوا خمس فخاخ على المونيتور: Pulse oximetry وBIS وTrain-of-four وPulse pressure variation وCVP، باللهجة المصرية والمصطلحات الطبية بالإنجليزي</p><ul><li>Dyshaemoglobins fool two-wavelength oximetry</li><li>Limitations of BIS monitoring</li><li>Qualitative fade assessment is inaccurate</li><li>Pulse pressure variation and fluid responsiveness</li><li>CVP is a trend, not a volume meter</li></ul>]]></content:encoded>
+      <pubDate>Fri, 01 Jan 2027 19:29:19 +0200</pubDate>
+      <enclosure url="https://archive.org/download/anaesthesia-pearls-podcast/ep31-five-traps-on-the-monitor.mp3" length="8389988" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://kareem19.github.io/anaesthesia-pearls-podcast/episodes/ep31-five-traps-on-the-monitor</guid>
+      <itunes:episode>31</itunes:episode>
+      <itunes:duration>00:08:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://kareem19.github.io/anaesthesia-pearls-podcast/assets/ep31.jpg"/>
+    </item>
     <item>
       <title>EP30: MRI, CT and Remote Locations</title>
       <description>Muse وAlex بيشرحوا خمس معلومات عن MRI وCT وremote locations باللهجة المصرية، والمصطلحات الطبية بالإنجليزي</description>
